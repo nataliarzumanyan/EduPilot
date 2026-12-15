@@ -1,0 +1,44 @@
+# Credentials
+.env*
+!.env.example
+*.pem
+*.key
+
+# Python environment
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local models
+models/
+*.gguf
+*.safetensors
+
+# Runtime data
+data/
+logs/
+outbox/
+*.log
+
+# macOS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.bak
+*.backup
+*.tmp
+*.orig
+*~
+
+# Video recordings
+*.mov
+*.mp4
+
+# Internal preparation documents
+docs/DEMO_SCRIPT.md
+docs/RUBRIC_MAP.md
