@@ -22,7 +22,7 @@ The demonstration presents the complete workflow, including lecture slide upload
 
 ## Project Deliverables
 
-- [Design Report (PDF)](docs/EduPilot_design_report.pdf)
+- [Design Report (PDF)](docs/EduPilot_design_report_Natali.pdf)
 - [Design Report (Markdown)](docs/design_report.md)
 - [Sample Teaching Package](examples/sample_output.md)
 - [Evaluation Results](eval/results.md)
